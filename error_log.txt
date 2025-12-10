@@ -1,0 +1,15 @@
+[10-Dec-2025 01:05:36 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'file' in 'field list' in C:\wamp64\www\MC_Hamirpur\save_defaulter_file.php:34
+Stack trace:
+#0 C:\wamp64\www\MC_Hamirpur\save_defaulter_file.php(34): mysqli->prepare('INSERT INTO def...')
+#1 {main}
+  thrown in C:\wamp64\www\MC_Hamirpur\save_defaulter_file.php on line 34
+[10-Dec-2025 01:05:46 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'order clause' in C:\wamp64\www\MC_Hamirpur\get_defaulter_files.php:25
+Stack trace:
+#0 C:\wamp64\www\MC_Hamirpur\get_defaulter_files.php(25): mysqli->query('SELECT * FROM d...')
+#1 {main}
+  thrown in C:\wamp64\www\MC_Hamirpur\get_defaulter_files.php on line 25
+[10-Dec-2025 01:05:55 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'file' in 'field list' in C:\wamp64\www\MC_Hamirpur\save_defaulter_file.php:34
+Stack trace:
+#0 C:\wamp64\www\MC_Hamirpur\save_defaulter_file.php(34): mysqli->prepare('INSERT INTO def...')
+#1 {main}
+  thrown in C:\wamp64\www\MC_Hamirpur\save_defaulter_file.php on line 34
